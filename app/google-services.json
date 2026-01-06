@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "505187572066",
+    "firebase_url": "https://ny-beauty-aesthetic-default-rtdb.firebaseio.com",
+    "project_id": "ny-beauty-aesthetic",
+    "storage_bucket": "ny-beauty-aesthetic.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:505187572066:android:04a2becbc43892bd9c743b",
+        "android_client_info": {
+          "package_name": "nybeauty.ezs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_QBB84Iv3qqiypYLFZdS-HuXxbLereJo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
